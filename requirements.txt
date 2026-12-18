@@ -1,0 +1,7 @@
+# O núcleo (src/robo_rocador) usa só a biblioteca padrão do Python 3.10+.
+# As dependências abaixo são OPCIONAIS, para o robô real:
+# opencv-python   # visão por câmera (frame BGR -> máscara de grama)
+# ultralytics     # modelo YOLO11n-seg (pessoa/animal/obstáculo)
+# fastapi         # backend HTTP do aplicativo
+# uvicorn         # servidor do backend
+# paho-mqtt       # telemetria/comandos via MQTT
